@@ -1,0 +1,8 @@
+{
+  "_说明": "填了 base_url/model/key 就走自己的图片接口；留空则用免费的 pollinations 兜底",
+  "base_url": "",
+  "model": "",
+  "key_enc": "",
+  "size": "1024x576",
+  "quality": ""
+}

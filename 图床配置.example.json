@@ -1,0 +1,10 @@
+{
+  "_说明": "自己的图片服务器（可选）。不填也不会影响本地排版",
+  "host": "your-server-ip",
+  "user": "your-user",
+  "key": "C:\\Users\\you\\.ssh\\your_key",
+  "remote_dir": "/var/lib/docker/volumes/your_caddy_data/_data/img",
+  "public_base": "https://your-domain/img",
+  "max_width": 1080,
+  "max_kb": 400
+}

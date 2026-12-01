@@ -1,0 +1,13 @@
+# 本目录所有文章共用的排版默认值（只影响排版，不涉及任何凭据）
+default_format_preset:
+  - 亲和
+default_format_scheme:
+  - 靛蓝
+caption_style: 有图注
+# ── 小标题卡片 ──
+# 把每个 ## 小标题下面的正文包进圆角底色卡片
+card_sections: true
+card_background: '#F7F8FA'
+card_radius: 16
+card_padding: '16px 18px 0'
+card_border: '1px solid #E8ECF1'

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>预览 · 把公众号排版交给流程，我只负责写字</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9ebee;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;}
+  .bar{position:sticky;top:0;z-index:10;background:#1f2329;color:#fff;padding:10px 16px;display:flex;align-items:center;gap:14px;font-size:13px;}
+  .bar .t{font-weight:600;}
+  .bar .h{opacity:.55;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .bar button{margin-left:auto;background:#07c160;color:#fff;border:0;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer;}
+  .bar button:hover{filter:brightness(1.06);}
+  .tip{font-size:12px;opacity:.8;min-width:132px;text-align:right;}
+  .stage{padding:22px 10px 70px;}
+  .phone{width:375px;max-width:100%;margin:0 auto;background:#fff;border-radius:8px;box-shadow:0 3px 20px rgba(0,0,0,.13);overflow:hidden;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="t">排版预览</span>
+  <span class="h">把公众号排版交给流程，我只负责写字</span>
+  <button onclick="copyAll()">复制全文</button>
+  <span class="tip" id="tip">粘到公众号后台</span>
+</div>
+<div class="stage"><div class="phone"><div id="article"><section style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size:16px; line-height:1.8; color:#1F1F1F; padding:16px 16px; text-align:left;">
+<p style="font-size:16px; line-height:1.95; letter-spacing:0.5px; color:#1F1F1F; margin:0 0 26px;">这是导语段落。它用来演示正文的基础阅读体验：行距、段距、字号，以及<strong style="color:#1F1F1F; font-weight:700; background:linear-gradient(transparent 74%, #E7E5EE 74%);">加粗</strong>在正文里起到的扫读作用。公众号排版真正难的不是「好看」，而是让读者在手机上连续读三屏不累。</p><h2 style="font-size:19px; font-weight:700; color:#FFFFFF; line-height:1.5; text-align:center; margin:56px 0 24px; padding:12px 22px; background:#6B5B95; border-radius:999px; text-wrap:balance;">一、排版到底在解决什么问题</h2><section style="background:#F7F8FA; border:1px solid #E8ECF1; border-radius:16px; padding:16px 18px 0; margin:0 0 26px;"><p style="font-size:16px; line-height:1.95; letter-spacing:0.5px; color:#1F1F1F; margin:0 0 26px;">把排版拆开看，其实只有三件事：一是<strong style="color:#1F1F1F; font-weight:700; background:linear-gradient(transparent 74%, #E7E5EE 74%);">信息层级</strong>，让读者一眼看出哪里是重点；二是<strong style="color:#1F1F1F; font-weight:700; background:linear-gradient(transparent 74%, #E7E5EE 74%);">阅读节奏</strong>，段落长短交替，别让屏幕一直糊着一大块字；三是<strong style="color:#1F1F1F; font-weight:700; background:linear-gradient(transparent 74%, #E7E5EE 74%);">视觉一致性</strong>，每篇的配色和标题样式统一，读者才会记住你的号。</p><section style="margin:44px 0; padding:26px 22px; background:#6B5B95; border-radius:20px; color:#FFFFFF;"><section style="font-size:20px; line-height:1.65; font-weight:700;">排版不是装饰，是把作者没写出来的结构画出来。</section><section style="margin-top:14px; font-size:13px; opacity:.8;">— 某位多产作者</section></section><p style="font-size:16px; line-height:1.95; letter-spacing:0.5px; color:#1F1F1F; margin:0 0 26px;">这三件事，人做要二十分钟，而且每篇都要重做一遍。</p></section><h2 style="font-size:19px; font-weight:700; color:#FFFFFF; line-height:1.5; text-align:center; margin:56px 0 24px; padding:12px 22px; background:#6B5B95; border-radius:999px; text-wrap:balance;">二、三步把这件事固定下来</h2><section style="background:#F7F8FA; border:1px solid #E8ECF1; border-radius:16px; padding:16px 18px 0; margin:0 0 26px;"><ul style="margin:0 0 26px; padding-left:22px; list-style:disc;"><li style="margin:0 0 12px;"><span style="font-weight:700; color:#6B5B95;">第一步</span><br><span style="font-size:15.5px; line-height:1.8; color:#555555;">稿子只用标准 Markdown 写，标题、加粗、引用、清单，不多写任何私有语法。</span></li><li style="margin:0 0 12px;"><span style="font-weight:700; color:#6B5B95;">第二步</span><br><span style="font-size:15.5px; line-height:1.8; color:#555555;">交给本地排版引擎，一套模版加一种配色，出微信能直接粘的 HTML。</span></li><li style="margin:0 0 12px;"><span style="font-weight:700; color:#6B5B95;">第三步</span><br><span style="font-size:15.5px; line-height:1.8; color:#555555;">浏览器里全选复制，粘进公众号后台，填标题、传封面，发。</span></li></ul><p style="font-size:16px; line-height:1.95; letter-spacing:0.5px; color:#1F1F1F; margin:0 0 26px;">关键在于第二步是<strong style="color:#1F1F1F; font-weight:700; background:linear-gradient(transparent 74%, #E7E5EE 74%);">纯本地</strong>的：不联网、不要密钥、不上传稿件。稿子写得再私密也不出这台机器。</p></section><h2 style="font-size:19px; font-weight:700; color:#FFFFFF; line-height:1.5; text-align:center; margin:56px 0 24px; padding:12px 22px; background:#6B5B95; border-radius:999px; text-wrap:balance;">三、发之前核对这几项</h2><section style="background:#F7F8FA; border:1px solid #E8ECF1; border-radius:16px; padding:16px 18px 0; margin:0 0 26px;"><ul style="margin:0 0 26px; padding-left:22px; list-style:disc;"><li style="font-size:16px; line-height:1.85; letter-spacing:0.3px; color:#1F1F1F; margin:0 0 10px;; list-style:none; display:flex; align-items:flex-start;"><section style="flex:0 0 auto; width:24px;"><svg width="16" height="16" viewBox="0 0 16 16" style="display:block;"><path d="M2.5 8.5 L6.2 12.2 L13.5 3.8" fill="none" stroke="#6B5B95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></section><section style="flex:1;">正文里没有重复标题（标题在后台单独填）</section></li><li style="font-size:16px; line-height:1.85; letter-spacing:0.3px; color:#1F1F1F; margin:0 0 10px;; list-style:none; display:flex; align-items:flex-start;"><section style="flex:0 0 auto; width:24px;"><svg width="16" height="16" viewBox="0 0 16 16" style="display:block;"><path d="M2.5 8.5 L6.2 12.2 L13.5 3.8" fill="none" stroke="#6B5B95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></section><section style="flex:1;">所有配图都是本地上传过的，不是外链</section></li><li style="font-size:16px; line-height:1.85; letter-spacing:0.3px; color:#1F1F1F; margin:0 0 10px;; list-style:none; display:flex; align-items:flex-start;"><section style="flex:0 0 auto; width:24px;"><svg width="16" height="16" viewBox="0 0 16 16" style="display:block;"><path d="M2.5 8.5 L6.2 12.2 L13.5 3.8" fill="none" stroke="#6B5B95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></section><section style="flex:1;">封面按 2.35:1 裁过</section></li><li style="font-size:16px; line-height:1.85; letter-spacing:0.3px; color:#1F1F1F; margin:0 0 10px;; list-style:none; display:flex; align-items:flex-start;"><section style="flex:0 0 auto; width:24px;"><svg width="16" height="16" viewBox="0 0 16 16" style="display:block;"><circle cx="8" cy="8" r="6.2" fill="none" stroke="#C9CED3" stroke-width="2"/></svg></section><section style="flex:1;">摘要手写了，不是自动抓正文前 54 字</section></li><li style="font-size:16px; line-height:1.85; letter-spacing:0.3px; color:#1F1F1F; margin:0 0 10px;; list-style:none; display:flex; align-items:flex-start;"><section style="flex:0 0 auto; width:24px;"><svg width="16" height="16" viewBox="0 0 16 16" style="display:block;"><circle cx="8" cy="8" r="6.2" fill="none" stroke="#C9CED3" stroke-width="2"/></svg></section><section style="flex:1;">文末留了引导关注</section></li></ul></section><h2 style="font-size:19px; font-weight:700; color:#FFFFFF; line-height:1.5; text-align:center; margin:56px 0 24px; padding:12px 22px; background:#6B5B95; border-radius:999px; text-wrap:balance;">四、几套模版怎么选</h2><section style="background:#F7F8FA; border:1px solid #E8ECF1; border-radius:16px; padding:16px 18px 0; margin:0 0 26px;"><table style="width:100%; border-collapse:separate; border-spacing:0; margin:0 0 28px; font-size:14.5px; border-radius:12px; overflow:hidden;"><tr><th style="color:#FFFFFF; font-size:13px; font-weight:700; padding:10px 12px; background:#6B5B95;">模版</th><th style="color:#FFFFFF; font-size:13px; font-weight:700; padding:10px 12px; background:#6B5B95;">适合的内容</th><th style="color:#FFFFFF; font-size:13px; font-weight:700; padding:10px 12px; background:#6B5B95;">视觉气质</th></tr><tr><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">亲和</td><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">教程、职场、新手向长文</td><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">圆润、好接近</td></tr><tr><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">资讯</td><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">快讯、评测、行业观察</td><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">大字、新闻体</td></tr><tr><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">书卷</td><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">人文、读书、深度长文</td><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">纸书、衬线</td></tr><tr><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">杂志</td><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">品牌故事、人物访谈</td><td style="color:#1F1F1F; padding:12px; border-bottom:1px solid #EEF0F2;">版面感、配图多</td></tr></table><p style="font-size:16px; line-height:1.95; letter-spacing:0.5px; color:#1F1F1F; margin:0 0 26px;">如果拿不准，就选「亲和 + 靛蓝」：它最不挑内容，企业号和 B 端内容用它不会出错。</p><hr style="border:none; height:6px; width:48px; background:#D9D4E3; border-radius:3px; display:block; margin:52px auto;" /><p style="font-size:16px; line-height:1.95; letter-spacing:0.5px; color:#1F1F1F; margin:0 0 26px;">排版这一步固定下来以后，真正需要你花时间的只剩选题和观点。这两样，恰好也是 AI 替不了的部分。</p><section style="margin:56px 0 0; text-align:center;"><section style="display:inline-block; padding:6px 22px; border-radius:999px; background:#F3F2F7; font-size:12px; letter-spacing:3px; color:#6B5B95;">END</section></section>
+</section></section></div></div></div>
+<script>
+async function copyAll(){
+  var el = document.getElementById('article');
+  var tip = document.getElementById('tip');
+  try {
+    if (navigator.clipboard && window.ClipboardItem) {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([el.innerHTML], {type:'text/html'}),
+        'text/plain': new Blob([el.innerText], {type:'text/plain'})
+      })]);
+      tip.textContent = '已复制 ✓ 去后台 Ctrl+V';
+      return;
+    }
+  } catch(e) {}
+  var r = document.createRange(); r.selectNodeContents(el);
+  var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+  var ok = false;
+  try { ok = document.execCommand('copy'); } catch(e) {}
+  s.removeAllRanges();
+  tip.textContent = ok ? '已复制 ✓ 去后台 Ctrl+V' : '请手动选中正文复制';
+}</script>
+</body>
+</html>
